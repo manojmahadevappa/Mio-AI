@@ -1,0 +1,20 @@
+﻿
+=======================================================
+  Mio AI ù Pipeline Test
+=======================================================
+  Input:  data/audio_samples/greeting.wav
+  Output: data/output_pipeline_test.wav
+=======================================================
+
+  Running pipeline... (STT --> LLM --> TTS)
+
+  [OK]  Transcription : "Hello, how are you doing today?"
+  [OK]  LLM Response  : "I'm doing great, thanks for asking. It's always nice to chat with someone new. How about you, how's your day going so far?"
+  [OK]  TTS Audio     : data/output_pipeline_test.wav (227,412 bytes)
+  [OK]  Latency       : 6490ms
+
+=======================================================
+  Layer 2 pipeline test complete!
+  Play data/output_pipeline_test.wav to hear Mio's response.
+=======================================================
+

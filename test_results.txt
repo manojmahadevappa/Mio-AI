@@ -1,0 +1,121 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.10.0, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Lenovo\Documents\Mio AI\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Lenovo\Documents\Mio AI
+configfile: pytest.ini
+plugins: anyio-4.12.1, asyncio-1.3.0
+asyncio: mode=auto, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 23 items
+
+tests/test_components/test_audio_processor.py::TestMulawConversion::test_pcm_to_mulaw_produces_bytes PASSED [  4%]
+tests/test_components/test_audio_processor.py::TestMulawConversion::test_mulaw_to_pcm_produces_bytes PASSED [  8%]
+tests/test_components/test_audio_processor.py::TestMulawConversion::test_roundtrip_length_preserved PASSED [ 13%]
+tests/test_components/test_audio_processor.py::TestMulawConversion::test_roundtrip_signal_approximation PASSED [ 17%]
+tests/test_components/test_audio_processor.py::TestSampleRateConversion::test_upsample_8k_to_16k PASSED [ 21%]
+tests/test_components/test_audio_processor.py::TestSampleRateConversion::test_downsample_16k_to_8k PASSED [ 26%]
+tests/test_components/test_audio_processor.py::TestSampleRateConversion::test_roundtrip_sample_rate PASSED [ 30%]
+tests/test_components/test_audio_processor.py::TestBase64::test_encode_decode_roundtrip PASSED [ 34%]
+tests/test_components/test_audio_processor.py::TestBase64::test_encode_returns_string PASSED [ 39%]
+tests/test_components/test_audio_processor.py::TestWavHelpers::test_pcm_to_wav_and_back PASSED [ 43%]
+tests/test_components/test_llm.py::TestLLMComponent::test_init_with_env_key PASSED [ 47%]
+tests/test_components/test_llm.py::TestLLMComponent::test_generate_returns_string PASSED [ 52%]
+tests/test_components/test_llm.py::TestLLMComponent::test_history_updated_after_generate PASSED [ 56%]
+tests/test_components/test_llm.py::TestLLMComponent::test_multi_turn_conversation PASSED [ 60%]
+tests/test_components/test_llm.py::TestLLMComponent::test_reset_history PASSED [ 65%]
+tests/test_components/test_stt.py::TestSTTComponent::test_init_with_env_key PASSED [ 69%]
+tests/test_components/test_stt.py::TestSTTComponent::test_transcribe_returns_dict PASSED [ 73%]
+tests/test_components/test_stt.py::TestSTTComponent::test_transcribe_text_returns_string PASSED [ 78%]
+tests/test_components/test_stt.py::TestSTTComponent::test_transcribe_accepts_real_wav_if_present SKIPPED [ 82%]
+tests/test_components/test_tts.py::TestTTSComponent::test_init_with_env_key PASSED [ 86%]
+tests/test_components/test_tts.py::TestTTSComponent::test_synthesize_returns_bytes PASSED [ 91%]
+tests/test_components/test_tts.py::TestTTSComponent::test_synthesize_to_wav_returns_wav PASSED [ 95%]
+.venv\Scripts\python : C:\U
+sers\Lenovo\Documents\Mio A
+I\.venv\lib\site-packages\_
+pytest\unraisableexception.
+py:67: PytestUnraisableExce
+ptionWarning: Exception 
+ignored in: <function _Proa
+ctorBasePipeTransport.__del
+__ at 0x000001B1C92F6E60>
+At line:1 char:1
++ .venv\Scripts\python -m 
+pytest 
+tests/test_components/ -v 
+--tb=short 2 ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecified: (C:\  
+  Users\Lenovo...0001B1C   
+ 92F6E60>:String) [], R    
+emoteException
+    + FullyQualifiedErrorI 
+   d : NativeCommandError
+ 
+
+Traceback (most recent 
+call last):
+  File "C:\Users\Lenovo\App
+Data\Local\Programs\Python\
+Python310\lib\asyncio\proac
+tor_events.py", line 116, 
+in __del__
+    self.close()
+  File "C:\Users\Lenovo\App
+Data\Local\Programs\Python\
+Python310\lib\asyncio\proac
+tor_events.py", line 108, 
+in close
+    self._loop.call_soon(se
+lf._call_connection_lost, 
+None)
+  File "C:\Users\Lenovo\App
+Data\Local\Programs\Python\
+Python310\lib\asyncio\base_
+events.py", line 745, in 
+call_soon
+    self._check_closed()
+  File "C:\Users\Lenovo\App
+Data\Local\Programs\Python\
+Python310\lib\asyncio\base_
+events.py", line 510, in 
+_check_closed
+    raise 
+RuntimeError('Event loop 
+is closed')
+RuntimeError: Event loop 
+is closed
+
+Enable tracemalloc to get 
+traceback where the object 
+was allocated.
+See https://docs.pytest.org
+/en/stable/how-to/capture-w
+arnings.html#resource-warni
+ngs for more info.
+  warnings.warn(pytest.Pyte
+stUnraisableExceptionWarnin
+g(msg))
+tests/test_components/test_tts.py::TestTTSComponent::test_synthesize_to_file_creates_wav PASSED [100%]
+
+============================== warnings summary ===============================
+tests/test_components/test_llm.py::TestLLMComponent::test_init_with_env_key
+  tests\test_components\test_llm.py:16: PytestWarning: The test <Function test_init_with_env_key> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.
+    def test_init_with_env_key(self):
+
+tests/test_components/test_llm.py::TestLLMComponent::test_reset_history
+  tests\test_components\test_llm.py:50: PytestWarning: The test <Function test_reset_history> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.
+    def test_reset_history(self):
+
+tests/test_components/test_stt.py::TestSTTComponent::test_init_with_env_key
+  tests\test_components\test_stt.py:35: PytestWarning: The test <Function test_init_with_env_key> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.
+    def test_init_with_env_key(self):
+
+tests/test_components/test_tts.py::TestTTSComponent::test_init_with_env_key
+  tests\test_components\test_tts.py:20: PytestWarning: The test <Function test_init_with_env_key> is marked with '@pytest.mark.asyncio' but it is not an async function. Please remove the asyncio mark. If the test is not marked explicitly, check for global marks applied via 'pytestmark'.
+    def test_init_with_env_key(self):
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 22 passed, 1 skipped, 4 warnings in 8.68s ==================

@@ -1,0 +1,53 @@
+﻿.venv\Scripts\python : 
+Traceback (most recent 
+call last):
+At line:1 char:1
++ .venv\Scripts\python 
+tools/poc_v2_test_suite.py 
+2>&1 | Out-File -File ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo         
+     : NotSpecifi    ed: 
+(Traceback (mo    st 
+recent call las    
+t)::String) [], Re    
+moteException
+    + FullyQualifiedEr    
+rorId : NativeComm    
+andError
+ 
+  File "C:\Users\Lenovo\Doc
+uments\Mio AI\tools\poc_v2_
+test_suite.py", line 503, 
+in <module>
+    asyncio.run(main())
+  File "C:\Users\Lenovo\App
+Data\Local\Programs\Python\
+Python310\lib\asyncio\runne
+rs.py", line 44, in run
+    return loop.run_until_c
+omplete(main)
+  File "C:\Users\Lenovo\App
+Data\Local\Programs\Python\
+Python310\lib\asyncio\base_
+events.py", line 641, in 
+run_until_complete
+    return future.result()
+  File "C:\Users\Lenovo\Doc
+uments\Mio AI\tools\poc_v2_
+test_suite.py", line 474, 
+in main
+    print("""
+  File "C:\Users\Lenovo\App
+Data\Local\Programs\Python\
+Python310\lib\encodings\cp1
+252.py", line 19, in encode
+    return codecs.charmap_e
+ncode(input,self.errors,enc
+oding_table)[0]
+UnicodeEncodeError: 
+'charmap' codec can't 
+encode characters in 
+position 2-61: character 
+maps to <undefined>

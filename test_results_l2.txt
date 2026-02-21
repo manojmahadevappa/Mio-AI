@@ -1,0 +1,58 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.10.0, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Lenovo\Documents\Mio AI\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Lenovo\Documents\Mio AI
+configfile: pytest.ini
+plugins: anyio-4.12.1, asyncio-1.3.0
+asyncio: mode=auto, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 18 items
+
+tests/test_integration/test_pipeline.py::TestSessionManager::test_create_session_returns_session PASSED [  5%]
+tests/test_integration/test_pipeline.py::TestSessionManager::test_create_session_has_system_prompt PASSED [ 11%]
+tests/test_integration/test_pipeline.py::TestSessionManager::test_get_session_returns_correct_session PASSED [ 16%]
+tests/test_integration/test_pipeline.py::TestSessionManager::test_get_nonexistent_session_returns_none PASSED [ 22%]
+tests/test_integration/test_pipeline.py::TestSessionManager::test_destroy_session PASSED [ 27%]
+tests/test_integration/test_pipeline.py::TestSessionManager::test_active_session_count PASSED [ 33%]
+tests/test_integration/test_pipeline.py::TestSessionManager::test_session_add_message PASSED [ 38%]
+tests/test_integration/test_pipeline.py::TestSessionManager::test_get_or_create_session PASSED [ 44%]
+tests/test_integration/test_pipeline.py::TestStateMachine::test_initial_state_is_idle PASSED [ 50%]
+tests/test_integration/test_pipeline.py::TestStateMachine::test_valid_transition_idle_to_listening PASSED [ 55%]
+tests/test_integration/test_pipeline.py::TestStateMachine::test_invalid_transition_returns_false PASSED [ 61%]
+tests/test_integration/test_pipeline.py::TestStateMachine::test_full_conversation_cycle PASSED [ 66%]
+tests/test_integration/test_pipeline.py::TestStateMachine::test_interrupt_during_responding PASSED [ 72%]
+tests/test_integration/test_pipeline.py::TestStateMachine::test_interrupt_fails_when_not_responding PASSED [ 77%]
+tests/test_integration/test_pipeline.py::TestStateMachine::test_on_enter_callback PASSED [ 83%]
+tests/test_integration/test_pipeline.py::TestStateMachine::test_reset_returns_to_idle PASSED [ 88%]
+tests/test_integration/test_pipeline.py::TestPipelineFlow::test_full_pipeline_with_wav_input PASSED [ 94%]
+.venv\Scripts\python : C:\Users\Lenovo\Documents\Mio 
+AI\.venv\lib\site-packages\_pytest\unraisableexception.py:67: PytestUnraisableExceptionWarning: 
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002E2A83F6E60>
+At line:1 char:1
++ .venv\Scripts\python -m pytest tests/test_integration/ -v --tb=short  ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo              : NotSpecifi    ed: (C:\Users\Leno    vo...0002E2A83F6E6    
+0>:String) [], Rem    oteException
+    + FullyQualifiedEr    rorId : NativeComm    andError
+ 
+
+Traceback (most recent call last):
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", 
+line 116, in __del__
+    self.close()
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", 
+line 108, in close
+    self._loop.call_soon(self._call_connection_lost, None)
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 
+745, in call_soon
+    self._check_closed()
+  File "C:\Users\Lenovo\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 
+510, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
+
+Enable tracemalloc to get traceback where the object was allocated.
+See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+  warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+tests/test_integration/test_pipeline.py::TestPipelineFlow::test_pipeline_missing_input_returns_error PASSED [100%]
+
+============================= 18 passed in 3.07s ==============================

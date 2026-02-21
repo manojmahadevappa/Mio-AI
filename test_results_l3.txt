@@ -1,0 +1,24 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.10.0, pytest-9.0.2, pluggy-1.6.0 -- C:\Users\Lenovo\Documents\Mio AI\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Lenovo\Documents\Mio AI
+configfile: pytest.ini
+plugins: anyio-4.12.1, asyncio-1.3.0
+asyncio: mode=auto, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 13 items
+
+tests/test_integration/test_server.py::TestTwilioParser::test_parse_start_event PASSED [  7%]
+tests/test_integration/test_server.py::TestTwilioParser::test_parse_media_event PASSED [ 15%]
+tests/test_integration/test_server.py::TestTwilioParser::test_parse_stop_event PASSED [ 23%]
+tests/test_integration/test_server.py::TestTwilioParser::test_decode_audio_returns_pcm PASSED [ 30%]
+tests/test_integration/test_server.py::TestTwilioParser::test_encode_audio_returns_twilio_json PASSED [ 38%]
+tests/test_integration/test_server.py::TestTwilioParser::test_mulaw_roundtrip PASSED [ 46%]
+tests/test_integration/test_server.py::TestTwilioParser::test_build_start_event PASSED [ 53%]
+tests/test_integration/test_server.py::TestTwilioParser::test_build_stop_event PASSED [ 61%]
+tests/test_integration/test_server.py::TestRoutes::test_health_endpoint PASSED [ 69%]
+tests/test_integration/test_server.py::TestRoutes::test_sessions_endpoint PASSED [ 76%]
+tests/test_integration/test_server.py::TestRoutes::test_metrics_endpoint PASSED [ 84%]
+tests/test_integration/test_server.py::TestWebSocket::test_websocket_accepts_connection PASSED [ 92%]
+tests/test_integration/test_server.py::TestWebSocket::test_websocket_handles_silence_without_crash PASSED [100%]
+
+============================= 13 passed in 2.64s ==============================
